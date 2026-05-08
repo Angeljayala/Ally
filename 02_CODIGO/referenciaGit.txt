@@ -1,0 +1,12 @@
+git init
+git add .
+git config --global user.email "josezetinamendez@gmail.com"
+git config --global user.name "Jose Zetina"
+git commit -m "se sube proyecto actualizado"
+git remote add origin https://gitlab.com/josesitozet/ally.git
+git branch -M main
+git push -u origin main
+
+git add .
+git commit -m "Agrego nueva funcionalidad"
+git push
